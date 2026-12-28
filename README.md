@@ -11,8 +11,3 @@ Me chamo Renan, tenho 22 anos. Sou formado em Análise e Desenvolvimento de Sist
   <img target="_blank" align="center" alt="JavaScript" src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E">
   <img target="_blank" align="center" alt="C#" src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white">
 </div>
-
-## Contato
-<p>📧 Email: renanstopa@outlook.com</p>
-<p>💼 Linkedin: www.linkedin.com/in/renan-stopa</p>
-<p>💬 Discord: Renan#5500</p>
